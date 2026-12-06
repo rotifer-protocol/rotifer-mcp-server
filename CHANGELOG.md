@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.20.3](https://github.com/rotifer-protocol/rotifer-mcp-server/compare/v0.20.2...v0.20.3) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn, hono, @hono/node-server and qs in the lockfile ([#173](https://github.com/rotifer-protocol/rotifer-mcp-server/issues/173)) ([9400fd4](https://github.com/rotifer-protocol/rotifer-mcp-server/commit/9400fd4df4f980df798929bc8241eb86af143bbd))
+
 ## [0.20.2](https://github.com/rotifer-protocol/rotifer-mcp-server/compare/v0.20.1...v0.20.2) (2026-11-17)
 
 
